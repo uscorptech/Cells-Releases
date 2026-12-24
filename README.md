@@ -1,19 +1,21 @@
 # Cells · Uscorp Tech
 
-Software gratuito a codice proprietario per Windows 10 e 11 x64, disponibile in italiano, inglese, spagnolo, francese e tedesco.
+1.1.2 per Windows 10 e 11 x64. Gratuito proprietario, cinque lingue e nessun account obbligatorio per i documenti.
 
-[Scarica Cells 1.0.0](https://github.com/uscorptech/Cells-Releases/releases/latest) · [Pagina ufficiale](https://www.uscorp.it/download/cells/) · [Guida all’uso](GUIDA-CLIENTI.md)
+[Pagina ufficiale](https://www.uscorp.it/download/cells/) · [Guida e limiti](GUIDA-CLIENTI.md) · [Release](https://github.com/uscorptech/Cells-Releases/releases/tag/v1.1.2)
 
-![Cells in modalità chiara](anteprima/cells-light.webp)
+![Cells](anteprima/cells-light.webp)
 
-| Programma | Versione per Windows |
+| Programma | Download Windows |
 | --- | --- |
-| Cells | [Scarica Cells 1.0.0](https://github.com/uscorptech/Cells-Releases/releases/download/v1.0.0/Uscorp-Cells-Setup-1.0.0.exe) |
+| Cells | [Scarica 1.1.2](https://github.com/uscorptech/Cells-Releases/releases/download/v1.1.2/Uscorp-Cells-Setup-1.1.2.exe) |
 
-Gli installer pubblicati qui sono identici a quelli distribuiti su uscorp.it. Nel rilascio sono disponibili il catalogo firmato originale e il file SHA256SUMS.txt per confrontare le impronte dei download. Gli aggiornamenti del programma continuano sul canale ufficiale uscorp.it.
+Write, Cells, Slides e Folio sono app indipendenti. Workspace gestisce installazione, riparazione e rimozione; sul desktop compaiono solo le app scelte, senza prefisso Uscorp. I file hanno icone documento con un piccolo simbolo dell’app.
 
-![Cells in modalità scura](anteprima/cells-dark.webp)
+SOFI contestuale usa invio esplicito, anteprima modificabile, backup precedente e annullamento. Occorre un collegamento personale al proprio server SOFI; ChatGPT diretto richiede ancora l’abilitazione del client proprietario da OpenAI. Nei test è stato usato un server simulato.
 
-La compatibilità con Microsoft Office è parziale. Conserva gli originali dei documenti. Gli installer 1.0.0 sono distribuiti senza firma Authenticode.
+Gli installer e i cataloghi firmati sono identici a quelli distribuiti su uscorp.it. Gli aggiornamenti rimangono sul canale Uscorp. Compatibilità Office parziale; conservare gli originali. Authenticode rinviato: Windows può mostrare un avviso.
+
+![Cells scuro](anteprima/cells-dark.webp)
 
 © Uscorp Tech.
