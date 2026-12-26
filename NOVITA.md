@@ -1,4 +1,6 @@
-# Workspace 1.3.2
+# Workspace 1.3.3
+
+La cornice superiore segue il tema di ciascuna app. In Write la galleria Stili occupa lo spazio disponibile. Nelle finestre ampie compaiono le etichette degli Appunti e i comandi di revisione. Cells mostra dieci stili di cella. Slides amplia i temi e rende disponibili i layout nella scheda Home. Folio distribuisce i comandi lungo tutta la barra e offre accesso diretto a colori, moduli, segnalibri e riconoscimento del testo.
 
 La versione stabile include le funzioni delle versioni di prova 1.3.0 e 1.3.1. Da Impostazioni scegli Controlla ora e poi Aggiorna. Il programma di aggiornamento chiede conferma per scaricare l’installer completo e ne verifica la firma del catalogo, la dimensione e l’impronta. Il passaggio dalla 1.1.2 mantiene le app selezionate e il profilo stabile. Chi arriva dalla 1.3.1 ritrova il profilo stabile. I dati della versione di prova restano nel profilo Workspace Preview.
 

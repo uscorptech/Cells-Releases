@@ -1,4 +1,4 @@
-# Workspace 1.3.2
+# Workspace 1.3.3
 
 Versione stabile con [motore documentale incluso](https://www.libreoffice.org/licenses/), pulsanti della finestra integrati, ribbon a gruppi adattivi e SOFI dentro l'area di lavoro. Write ha righelli sui due assi e spostamento; Cells righe e colonne ridimensionabili con adattamento al doppio clic e salvataggio XLSX/ODS; Slides un tema classico con titolo e sottotitolo, miniature e note; Folio font CJK. [Dettagli e limiti](NOVITA.md). Il lavoro complessivo rimane aperto. OneDrive e Authenticode sono rinviati. Le app usano il profilo Windows Workspace e il canale stabile di uscorp.it.
 
