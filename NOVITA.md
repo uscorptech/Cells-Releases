@@ -1,16 +1,14 @@
-# UScorp Workspace 1.3.8
+# UScorp Workspace 1.3.9
 
-Versione stabile per Windows 10 e 11 x64. Gli installer includono il motore LibreOffice per gli strumenti avanzati.
+Versione stabile per Windows 10 e 11 x64. Gli installer includono LibreOffice per gli strumenti avanzati.
 
 | App | Funzione nativa | Prove |
 |---|---|---|
-| Write | Collegamento dell’intestazione e del piè di pagina nei nuovi DOCX. Campi data, autore, nome file e totale pagine. | Word ha riconosciuto un’intestazione collegata, un piè di pagina autonomo e aggiornato la data e il totale. |
-| Cells | Ordinamento per livelli, importazione CSV e JSON, tabelle di ipotesi a una o due variabili. | Excel ha riaperto i dati ordinati, i valori numerici e il testo letterale. Le ipotesi generano valori statici, fino a 100 combinazioni. |
-| Slides | Tempi e ripetizioni, transizioni, ritaglio temporale, volume e sottotitoli WebVTT. | PowerPoint ha riconosciuto un effetto dopo il precedente con ritardo di 0,3 s e due ripetizioni. Video da 100 a 500 ms e volume al 50%. |
-| Folio | Campi obbligatori, limiti numerici, somma e prodotto. Pulizia selettiva di metadati e commenti semplici. | PDF riaperto con il risultato del calcolo, i campi obbligatori e il titolo. Autore e commento selezionati rimossi. |
+| Write | Frazioni, radici, integrali e matrici 2 × 2 in DOCX. Confronto di paragrafi e accettazione selettiva del testo. Margini speculari, rilegatura e sillabazione. | Word ha riconosciuto quattro equazioni OMML, il testo selezionato, i margini speculari e la rilegatura da 12 pt. |
+| Cells | Sparkline, area di stampa, titoli ripetuti, scala, intestazione e interruzioni manuali. Protezione di fogli e struttura senza password. | Excel ha riaperto il grafico con origine E7:F7 e l’area D2:G7 con scala 80%. Foglio protetto con intervallo A1:A2 modificabile. |
+| Slides | Ritaglio per lato e a ellisse, ombre, riflessi, sfumature, opacità e contorno. | PowerPoint ha riconosciuto ritaglio, ombra, riflesso, sfumatura e contorno. Slides conserva l’immagine originale. |
+| Folio | Commenti PDF, risposte, stato di risoluzione e marcature testuali. OCR fino a 20 pagine con selezione della lingua e rotazione. | Verificati commenti, risposte e sottolineatura nel PDF riaperto. Per il collaudo multipagina è stata simulata la risposta del riconoscitore Windows. |
 
-Il controllo di accessibilità segnala problemi di contrasto, titoli, tabelle, testi alternativi e ordine. Write offre un’anteprima di sostituzione dei font mancanti.
-
-Le regole di calcolo di Folio valgono per la compilazione corrente. I sottotitoli sono disponibili in Slides e gli altri programmi possono ignorarli o eliminarli. I campi DOCX diventano testo in ODT. Le funzioni Office avanzate restano parziali. Conservare gli originali.
+Il confronto considera il testo dei paragrafi nella stessa posizione. La protezione dei fogli limita le modifiche accidentali. L’OCR richiede la lingua installata in Windows. Alcuni effetti, impostazioni di stampa e oggetti complessi possono perdere informazioni in altri formati. Conservare gli originali.
 
 Installer senza firma Authenticode. Gli aggiornamenti usano cataloghi firmati e verificano l’integrità dei pacchetti.

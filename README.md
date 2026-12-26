@@ -1,4 +1,4 @@
-# Cells 1.3.8 · Uscorp Tech
+# Cells 1.3.9 · Uscorp Tech
 
 Windows 10–11 x64, gratuito proprietario. Quattro app indipendenti e un gestore unico, senza account obbligatorio per i documenti.
 
@@ -8,7 +8,7 @@ Windows 10–11 x64, gratuito proprietario. Quattro app indipendenti e un gestor
 
 | App | Download |
 | --- | --- |
-| Cells | [Scarica 1.3.8](https://github.com/uscorptech/Cells-Releases/releases/download/v1.3.8/Uscorp-Cells-Setup-1.3.8.exe) |
+| Cells | [Scarica 1.3.9](https://github.com/uscorptech/Cells-Releases/releases/download/v1.3.9/Uscorp-Cells-Setup-1.3.9.exe) |
 
 Interfaccia con comandi finestra integrati, ribbon adattivo e SOFI dentro l'area di lavoro. Write aggiunge due righelli, Cells dimensioni delle righe/colonne e adattamento al doppio clic, Slides un tema classico e note, Folio font CJK. Avanzato apre una copia in un editor LibreOffice dedicato, incluso nell'installer.
 
