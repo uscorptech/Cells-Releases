@@ -1,21 +1,21 @@
-# Cells · Uscorp Tech
+# Cells 1.3.1 beta · Uscorp Tech
 
-1.1.2 per Windows 10 e 11 x64. Gratuito proprietario, cinque lingue e nessun account obbligatorio per i documenti.
+Windows 10–11 x64, gratuito proprietario. Quattro app indipendenti e un gestore unico, senza account obbligatorio per i documenti.
 
-[Pagina ufficiale](https://www.uscorp.it/download/cells/) · [Guida e limiti](GUIDA-CLIENTI.md) · [Release](https://github.com/uscorptech/Cells-Releases/releases/tag/v1.1.2)
+[Pagina ufficiale](https://www.uscorp.it/download/cells/) · [Guida](GUIDA-CLIENTI.md) · [Novità e limiti](NOVITA.md)
 
-![Cells](anteprima/cells-light.webp)
+![Cells](anteprima/cells-light.png)
 
-| Programma | Download Windows |
+| App | Download |
 | --- | --- |
-| Cells | [Scarica 1.1.2](https://github.com/uscorptech/Cells-Releases/releases/download/v1.1.2/Uscorp-Cells-Setup-1.1.2.exe) |
+| Cells | [Scarica beta 1.3.1](https://github.com/uscorptech/Cells-Releases/releases/download/v1.3.1/Uscorp-Cells-Setup-1.3.1.exe) |
 
-Write, Cells, Slides e Folio sono app indipendenti. Workspace gestisce installazione, riparazione e rimozione; sul desktop compaiono solo le app scelte, senza prefisso Uscorp. I file hanno icone documento con un piccolo simbolo dell’app.
+Interfaccia con comandi finestra integrati, ribbon adattivo e SOFI dentro l'area di lavoro. Write aggiunge due righelli, Cells dimensioni delle righe/colonne e adattamento al doppio clic, Slides un tema classico e note, Folio font CJK. Avanzato apre una copia in un editor LibreOffice dedicato, incluso nell'installer.
 
-SOFI contestuale usa invio esplicito, anteprima modificabile, backup precedente e annullamento. Occorre un collegamento personale al proprio server SOFI; ChatGPT diretto richiede ancora l’abilitazione del client proprietario da OpenAI. Nei test è stato usato un server simulato.
+**Compatibilità Office parziale.** VBA, Power Query/DAX, slicer e altre funzioni Microsoft non hanno parità completa. Il motore avanzato ha una differenza LAMBDA verificata; le copie ricalcolate con nuovi errori vengono scartate. Conserva gli originali.
 
-Gli installer e i cataloghi firmati sono identici a quelli distribuiti su uscorp.it. Gli aggiornamenti rimangono sul canale Uscorp. Compatibilità Office parziale; conservare gli originali. Authenticode rinviato: Windows può mostrare un avviso.
+La beta sostituisce le app installate e usa un profilo dati separato. Il primo passaggio richiede il pacchetto manuale. Il motore comune è incluso anche nei pacchetti singoli: download oltre 500 MB e circa 2 GB installati, più spazio temporaneo. Authenticode rinviato: Windows può mostrare un avviso. UAC su PC pulito, più monitor e audio fisico non collaudati.
 
-![Cells scuro](anteprima/cells-dark.webp)
+I cataloghi sono firmati e gli aggiornamenti della beta usano il canale preview uscorp.it. La stabile 1.1.2 e il ponte dei client precedenti restano separati. Licenze e attribuzioni LibreOffice e degli altri componenti sono incluse nel pacchetto.
 
-© Uscorp Tech.
+![Cells scuro](anteprima/cells-dark.png)
