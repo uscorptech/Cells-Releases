@@ -1,18 +1,19 @@
-# UScorp Workspace 1.3.6
+# UScorp Workspace 1.3.7
 
 Versione stabile per Windows 10 e 11 x64. La suite e le singole app includono LibreOffice per gli strumenti avanzati.
 
 | Formato | Funzione nativa | Prove |
 |---|---|---|
-| DOCX e ODT | Tabulatori sul righello, con guide a puntini, trattini o linee | Riapertura in Write. Word ha confermato il tabulatore destro a 212,6 punti con guida a puntini. |
-| XLSX | Collegamenti esterni e opzione per disattivare l’aggiornamento | Excel ha riaperto la formula e il valore memorizzato 125. |
-| XLSX | Precedenti, dipendenti e riferimenti circolari. Adattamento di celle unite | Prove in Cells. Excel ha confermato 68 punti di altezza per l’intervallo A1:B2. |
-| PPTX | Sequenza con selezione multipla, duplicazione e sezioni | PowerPoint ha riconosciuto una sezione di quattro diapositive. Il riordino conserva gli originali delle singole slide. |
-| PDF | Allegati e confronto affiancato | Inserimento, estrazione e rimozione di un allegato. Confronto di testo e pixel per pagina in Folio. |
-| Archivio locale | Modelli personali e anteprima di SOFI Backup | Rinomina e rimozione di un modello, verifica dello storico e anteprima prima dell’apertura della copia. |
+| DOCX e ODT | Margini per lato e numerazione per sezione, con prefisso e numeri romani o lettere | Riapertura in Write e Word. Verificati quattro margini e numerazione T-X. |
+| XLSX | Formati personalizzati per positivi, negativi, zero e testo, colori e condizioni | Excel ha riaperto i valori (4,00), zero e ID B. |
+| XLSX e XLSB | Anteprima del primo foglio in sola lettura fino a 64 MiB | Campione da 25 MiB, flusso chiuso dopo l’apertura. Provato anche l’annullamento. |
+| PPTX | Percorsi personalizzati, diapositive nascoste e prova intervalli | PowerPoint ha riconosciuto il percorso Vendite, la seconda diapositiva nascosta e il tempo di avanzamento. |
+| PDF e XLSX | Dati dei moduli in JSON, raccolta delle risposte in un foglio | Riapertura in Folio e due risposte in Excel, inclusa una stringa simile a una formula. |
+| PDF | Oscuramento in una copia separata | Verifica dopo la riapertura di testo, annotazioni, moduli e allegati. |
+| DOCX e PPTX | SOFI crea un documento o una presentazione dalla selezione di Cells | Riapertura in Word e PowerPoint con origine, formula e risultato. |
 
-Il confronto PDF associa le pagine per numero. La gestione degli allegati riguarda gli elenchi semplici. La visualizzazione dei tabulatori personalizzati nell’editor è parziale. Per modifiche strutturali a file importati complessi può servire una copia convertita.
+L’oscuramento trasforma tutte le pagine in immagini. La copia perde il testo ricercabile, i moduli, i collegamenti, le firme, gli allegati e i segnalibri. L’originale e le bozze locali conservano i dati. Il limite complessivo è 60 megapixel.
 
-La compatibilità Office resta parziale. I progetti VBA sono conservati nei pacchetti compatibili senza esecuzione. Le query M supportate in Cells sono limitate alle tabelle locali e alla selezione di colonne. Le anteprime XLSB e dei grandi XLSX sono in sola lettura.
+L’anteprima di Cells ha limiti di dimensione e di contenuto. I percorsi di Slides seguono l’ordine delle diapositive. La compatibilità Office resta parziale. Le macro VBA sono conservate nei pacchetti compatibili senza esecuzione. Le query M supportate in Cells sono limitate alle tabelle locali e alla selezione di colonne.
 
 I cataloghi di aggiornamento sono firmati. Gli installer sono privi di firma Authenticode.
