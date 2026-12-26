@@ -1,15 +1,24 @@
-# UScorp Workspace 1.4.3
+# UScorp Workspace 1.4.4
 
 Versione stabile per Windows 10 e 11 x64.
 
-| Funzione | Disponibilità | Prove |
+## ChatGPT nelle quattro app
+
+Apri **SOFI** nella barra superiore. **Accedi a ChatGPT** è il primo pulsante del pannello.
+
+Con il solo browser puoi copiare la richiesta, incollarla in ChatGPT e riportare la risposta in Workspace. L’apertura del sito non invia il documento.
+
+Per ricevere le risposte direttamente nell’editor, importa il file personale in **SOFI online**. Occorrono un server SOFI con supporto ChatGPT e un account autorizzato. Dopo l’accesso scegli il modello, conferma la condivisione e premi **Usa ChatGPT**. Controlla il testo prima di inviarlo. Le modifiche richiedono un’anteprima e una conferma.
+
+Le prove hanno usato un server simulato per accesso, scelta del modello, consenso e revoca. L’autorizzazione con un account reale dipende da OpenAI.
+
+## Editor
+
+| App | Novità | Prove |
 |---|---|---|
-| Write · sezioni DOCX | Inizio continuo, alla pagina successiva, pari o dispari. Orientamento, colonne e vincoli di paragrafo. | Word ha riaperto una seconda sezione orizzontale a due colonne su pagina dispari, con tre pagine totali. |
-| Cells · XLSB e grandi XLSX | Nel primo foglio, seleziona un numero per cambiarlo in una copia. Le formule conservano i risultati precedenti fino al ricalcolo in Excel. | Excel ha ricalcolato B2 a 42 nell’XLSB e D120001 a 18,75 nell’XLSX da 480.004 celle. |
-| Cells · grafici XLSX | Colonne e linea su asse destro, titoli degli assi e scelta delle due serie. | Riapertura in Cells ed Excel con due serie e asse secondario. |
-| Slides · dispense | In Relatore, scegli Dispense e note. Anteprima A4 con 2, 3, 4, 6 o 9 slide oppure una slide per pagina con note. | Stampa PDF di quattro diapositive con tutti e sei i formati. |
-| Folio · firme PDF | Verifica delle firme CMS compatibili, intervallo coperto, dati successivi e attendibilità locale. Per firmare, scegli una copia e un certificato Windows. | Prova con certificato temporaneo autofirmato e controllo del riquadro di firma. |
+| Write | Note di chiusura, numerazione per sezione e proprietà delle tabelle. | Riapertura in Word delle note DOCX e di una tabella con larghezza al 75%, margini e bordi personalizzati. |
+| Cells | Barre dati, scale colore, semafori, regole di confronto e convalida dati. | Quattro regole riaperte in Excel. Nella conversione da ODS a XLSX tramite LibreOffice una regola numerica è andata persa. |
+| Slides | Percorsi personalizzati, animazioni in entrata e uscita, traiettorie curve. | PowerPoint ha riaperto il percorso con le diapositive 3 e 1 nell’ordine scelto. |
+| Folio | Campi testo, caselle, pulsanti di scelta, menu, ordine di tabulazione e segnalibri gerarchici. | Riapertura dei PDF con quattro campi e segnalibri su due livelli. |
 
-Cells modifica soltanto numeri esistenti in file compatibili fino a 24 MB. Per XLSB e grandi XLSX il primo foglio mostra fino a 600.000 celle. Folio firma una copia di un PDF privo di firme, con pagina non ruotata, usando l’orologio del PC. La verifica offline dipende dai certificati disponibili sul sistema.
-
-Il supporto Office resta parziale. Per i formati storici DOC, XLS e PPT è disponibile la conversione con LibreOffice. VBA, Power Query, DAX, documenti protetti da criteri aziendali e componenti aggiuntivi hanno limitazioni. Conserva gli originali.
+La compatibilità con Office resta parziale. Controlla gli avvisi di conversione e conserva gli originali.
