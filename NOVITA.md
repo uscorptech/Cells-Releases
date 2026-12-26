@@ -1,19 +1,16 @@
-# UScorp Workspace 1.3.7
+# UScorp Workspace 1.3.8
 
-Versione stabile per Windows 10 e 11 x64. La suite e le singole app includono LibreOffice per gli strumenti avanzati.
+Versione stabile per Windows 10 e 11 x64. Gli installer includono il motore LibreOffice per gli strumenti avanzati.
 
-| Formato | Funzione nativa | Prove |
+| App | Funzione nativa | Prove |
 |---|---|---|
-| DOCX e ODT | Margini per lato e numerazione per sezione, con prefisso e numeri romani o lettere | Riapertura in Write e Word. Verificati quattro margini e numerazione T-X. |
-| XLSX | Formati personalizzati per positivi, negativi, zero e testo, colori e condizioni | Excel ha riaperto i valori (4,00), zero e ID B. |
-| XLSX e XLSB | Anteprima del primo foglio in sola lettura fino a 64 MiB | Campione da 25 MiB, flusso chiuso dopo l’apertura. Provato anche l’annullamento. |
-| PPTX | Percorsi personalizzati, diapositive nascoste e prova intervalli | PowerPoint ha riconosciuto il percorso Vendite, la seconda diapositiva nascosta e il tempo di avanzamento. |
-| PDF e XLSX | Dati dei moduli in JSON, raccolta delle risposte in un foglio | Riapertura in Folio e due risposte in Excel, inclusa una stringa simile a una formula. |
-| PDF | Oscuramento in una copia separata | Verifica dopo la riapertura di testo, annotazioni, moduli e allegati. |
-| DOCX e PPTX | SOFI crea un documento o una presentazione dalla selezione di Cells | Riapertura in Word e PowerPoint con origine, formula e risultato. |
+| Write | Collegamento dell’intestazione e del piè di pagina nei nuovi DOCX. Campi data, autore, nome file e totale pagine. | Word ha riconosciuto un’intestazione collegata, un piè di pagina autonomo e aggiornato la data e il totale. |
+| Cells | Ordinamento per livelli, importazione CSV e JSON, tabelle di ipotesi a una o due variabili. | Excel ha riaperto i dati ordinati, i valori numerici e il testo letterale. Le ipotesi generano valori statici, fino a 100 combinazioni. |
+| Slides | Tempi e ripetizioni, transizioni, ritaglio temporale, volume e sottotitoli WebVTT. | PowerPoint ha riconosciuto un effetto dopo il precedente con ritardo di 0,3 s e due ripetizioni. Video da 100 a 500 ms e volume al 50%. |
+| Folio | Campi obbligatori, limiti numerici, somma e prodotto. Pulizia selettiva di metadati e commenti semplici. | PDF riaperto con il risultato del calcolo, i campi obbligatori e il titolo. Autore e commento selezionati rimossi. |
 
-L’oscuramento trasforma tutte le pagine in immagini. La copia perde il testo ricercabile, i moduli, i collegamenti, le firme, gli allegati e i segnalibri. L’originale e le bozze locali conservano i dati. Il limite complessivo è 60 megapixel.
+Il controllo di accessibilità segnala problemi di contrasto, titoli, tabelle, testi alternativi e ordine. Write offre un’anteprima di sostituzione dei font mancanti.
 
-L’anteprima di Cells ha limiti di dimensione e di contenuto. I percorsi di Slides seguono l’ordine delle diapositive. La compatibilità Office resta parziale. Le macro VBA sono conservate nei pacchetti compatibili senza esecuzione. Le query M supportate in Cells sono limitate alle tabelle locali e alla selezione di colonne.
+Le regole di calcolo di Folio valgono per la compilazione corrente. I sottotitoli sono disponibili in Slides e gli altri programmi possono ignorarli o eliminarli. I campi DOCX diventano testo in ODT. Le funzioni Office avanzate restano parziali. Conservare gli originali.
 
-I cataloghi di aggiornamento sono firmati. Gli installer sono privi di firma Authenticode.
+Installer senza firma Authenticode. Gli aggiornamenti usano cataloghi firmati e verificano l’integrità dei pacchetti.
