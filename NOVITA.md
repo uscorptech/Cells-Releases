@@ -1,10 +1,6 @@
-# Aggiornamento 1.3.1 beta
+# Workspace 1.3.2
 
-La distribuzione corrente è 1.3.1. Include le dieci librerie Microsoft Visual C++ x64 originali del pacchetto ufficiale del motore, installate nella cartella del motore stesso: non dipende dalla presenza di Visual C++ già installato. Le librerie e la licenza Microsoft restano originali. I pacchetti 1.3.0 già caricati sono conservati senza sovrascrittura. Tutte le modifiche e i limiti descritti sotto restano applicabili. Il setup riprova per un tempo limitato gli spostamenti di file momentaneamente occupati, mantenendo rollback e controlli dei documenti aperti. Il collaudo include un blocco transitorio simulato.
-
-# Workspace 1.3.0 beta
-
-La pubblicazione su uscorp.it e GitHub è autorizzata dal proprietario. Questo documento descrive le funzioni implementate; la conferma di pubblicazione va registrata soltanto dopo le verifiche remote. La stabile precedente resta 1.1.2.
+La versione stabile include le funzioni delle versioni di prova 1.3.0 e 1.3.1. Da Impostazioni scegli Controlla ora e poi Aggiorna. Il programma di aggiornamento chiede conferma per scaricare l’installer completo e ne verifica la firma del catalogo, la dimensione e l’impronta. Il passaggio dalla 1.1.2 mantiene le app selezionate e il profilo stabile. Chi arriva dalla 1.3.1 ritrova il profilo stabile. I dati della versione di prova restano nel profilo Workspace Preview.
 
 ## Interfaccia e documenti
 
@@ -32,4 +28,4 @@ La suite non ha compatibilità Office al 100%. L'editor avanzato può convertire
 
 ## Distribuzione
 
-Cinque installer, selezione dei componenti e rimozione parziale/totale; le app restano indipendenti. La beta aggiorna l'installazione comune, non si installa affiancata alla stabile; usa però un profilo dati separato. Catalogo preview distinto e firmato, sorgenti GitHub privati e release pubbliche come Shield. Nessuna sostituzione di installer già pubblicati a uno stesso URL. Il passaggio iniziale richiede il pacchetto manuale e spazio per il motore più la preparazione e il ripristino.
+Cinque installer completi con motore LibreOffice e librerie Microsoft Visual C++ x64 incluse. I pacchetti di aggiornamento sono disponibili sui tre canali di uscorp.it. I sorgenti sono privati e le release GitHub pubbliche.

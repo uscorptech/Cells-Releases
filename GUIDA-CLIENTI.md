@@ -1,10 +1,10 @@
-# Workspace 1.3.1 beta
+# Workspace 1.3.2
 
-Beta con [motore documentale incluso](https://www.libreoffice.org/licenses/), pulsanti della finestra integrati, ribbon a gruppi adattivi e SOFI dentro l'area di lavoro. Write ha righelli sui due assi e spostamento; Cells righe e colonne ridimensionabili con adattamento al doppio clic e salvataggio XLSX/ODS; Slides un tema classico con titolo e sottotitolo, miniature e note; Folio font CJK. [Dettagli e limiti della 1.3.1](NOVITA.md). Il lavoro complessivo rimane aperto. OneDrive e Authenticode sono rinviati. La distribuzione della beta è stata autorizzata; il profilo `Workspace Preview` e il canale preview su uscorp.it sono separati dalla stabile 1.1.2.
+Versione stabile con [motore documentale incluso](https://www.libreoffice.org/licenses/), pulsanti della finestra integrati, ribbon a gruppi adattivi e SOFI dentro l'area di lavoro. Write ha righelli sui due assi e spostamento; Cells righe e colonne ridimensionabili con adattamento al doppio clic e salvataggio XLSX/ODS; Slides un tema classico con titolo e sottotitolo, miniature e note; Folio font CJK. [Dettagli e limiti](NOVITA.md). Il lavoro complessivo rimane aperto. OneDrive e Authenticode sono rinviati. Le app usano il profilo Windows Workspace e il canale stabile di uscorp.it.
 
 Software gratuito proprietario per Windows 10–11 x64. **Workspace gestisce Write, Cells, Slides e Folio**, quattro applicazioni indipendenti. Nessun account obbligatorio per lavorare sui documenti. Italiano, inglese, spagnolo, francese e tedesco; temi Predefinito e Uscorp Tech, chiaro/scuro/automatico.
 
-[Download ufficiale](https://www.uscorp.it/download/workspace/) · [Singole app](https://www.uscorp.it/download/#programmi) · [Funzioni e limiti](NOVITA.md) · [SOFI](NOVITA.md)
+[Download ufficiale](https://www.uscorp.it/apps/workspace/downloads/) · [Singole app](https://www.uscorp.it/apps/workspace/downloads/) · [Funzioni e limiti](NOVITA.md) · [SOFI](NOVITA.md)
 
 ## Installazione e gestione
 
@@ -38,5 +38,5 @@ Il server personale può usare il proprio provider autorizzato. Il collegamento 
 
 Il [catalogo firmato](https://www.uscorp.it/download/workspace/) offre 60 modelli, 12 per ciascuna lingua. Il client verifica firma, dimensione e SHA-256 prima dell’apertura come copia. I documenti personali non vengono caricati. Offline rimangono i modelli inclusi e la cache valida.
 
-Il [canale stabile](https://www.uscorp.it/download/workspace/) e il ponte per i vecchi client restano sulla 1.1.2. La 1.3.1 usa `/aggiornamenti/workspace/preview/`, con catalogo firmato distinto. Il primo passaggio alla beta richiede il download manuale: i vecchi client non accettano pacchetti di queste dimensioni. L'archivio del motore pesa circa 502 MB e occupa circa 1,53 GB estratto, oltre alle app e allo spazio temporaneo di installazione. I pacchetti singoli includono lo stesso motore comune.
+Da Impostazioni scegli **Controlla ora**, poi **Aggiorna**. Il primo download è un piccolo programma che verifica l’installer completo e chiede conferma per scaricarlo (circa 539 MB). Salva i documenti e chiudi le app prima di proseguire. Anche chi usa la 1.1.2 può aggiornare da qui. Le versioni di prova precedenti passano al profilo stabile, con le impostazioni di Workspace. Il profilo di prova conserva i suoi dati.
 
