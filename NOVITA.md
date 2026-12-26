@@ -1,33 +1,22 @@
-# Workspace 1.3.3
+# UScorp Workspace 1.3.4
 
-La cornice superiore segue il tema di ciascuna app. In Write la galleria Stili occupa lo spazio disponibile. Nelle finestre ampie compaiono le etichette degli Appunti e i comandi di revisione. Cells mostra dieci stili di cella. Slides amplia i temi e rende disponibili i layout nella scheda Home. Folio distribuisce i comandi lungo tutta la barra e offre accesso diretto a colori, moduli, segnalibri e riconoscimento del testo.
+Versione per Windows 10 e 11 x64. Write, Cells, Slides e Folio si installano insieme o singolarmente. La suite e i pacchetti singoli includono LibreOffice per gli strumenti avanzati.
 
-La versione stabile include le funzioni delle versioni di prova 1.3.0 e 1.3.1. Da Impostazioni scegli Controlla ora e poi Aggiorna. Il programma di aggiornamento chiede conferma per scaricare l’installer completo e ne verifica la firma del catalogo, la dimensione e l’impronta. Il passaggio dalla 1.1.2 mantiene le app selezionate e il profilo stabile. Chi arriva dalla 1.3.1 ritrova il profilo stabile. I dati della versione di prova restano nel profilo Workspace Preview.
+## Compatibilità verificata
 
-## Interfaccia e documenti
+| Formato | Funzione | Risultato sui campioni sintetici |
+|---|---|---|
+| DOCX, ODT | Rientri di prima riga e destra | Modifica dai righelli e riapertura in Write. Word ha letto entrambi i rientri da 27 punti nel DOCX. |
+| XLSX | Riferimenti 3D, LET, LAMBDA, XLOOKUP e SEQUENCE | Dopo la modifica di B2, Excel ha restituito 61, 21, 5, 20 e 210. |
+| XLSX | Slicer esistente | Selezione multipla in Cells. Excel ha riaperto la pivot filtrata su Nord e Sud. Il risultato della pivot si aggiorna in Excel. |
+| XLSX | Power Query | Conservazione della definizione originale. Cells legge tabelle locali letterali e proiezioni di colonne. Excel ha riaperto la query CampioneLocale con le righe Nord 100 e Sud 200 importate nel foglio. |
+| PPTX | Livelli | Rinomina, visibilità e blocco di spostamento e ridimensionamento. Riapertura verificata in Slides. |
+| PDF | Ritaglio | Regolazione del CropBox per intervallo di pagine. La riapertura conferma le dimensioni. Il ritaglio lascia il contenuto nel PDF. |
 
-- Comandi minimizza, ingrandisci/ripristina e chiudi nella testata dell'app. Aree di trascinamento WebView2 native, menu di sistema e doppio clic; il controllo X conserva la conferma per i documenti modificati. Ridimensionamento e area massimizzata verificati nel test Windows; DPI diversi e più monitor fisici non collaudati.
-- SOFI flottante dentro l'area del documento: scorrimento alla sua destra e barra inferiore continua. 32 combinazioni di app, dimensioni e palette verificate, più il test contestuale di selezione/anteprima/backup/annullamento.
-- Accesso rapido e personalizzazione nella riga delle schede, senza riga aggiuntiva. Gruppi del ribbon adattivi con menu nelle finestre strette, gallerie e comandi di ricerca conservati.
-- Write: navigazione per titoli, pagine e risultati; righelli orizzontale e verticale in centimetri, allineati alla pagina durante zoom e scorrimento. Il rientro sinistro si regola dal marcatore, anche con la tastiera. Il modello attuale limita il rientro a otto livelli da 18 pt; non è il sistema completo di tabulatori e margini indipendenti di Word.
-- Cells: foglio bianco anche con interfaccia scura, densità più vicina a Excel, bordi delle intestazioni trascinabili e adattamento al doppio clic. Dimensioni salvate nei formati nativi XLSX e ODS, anche sulle righe vuote; conservazione del pacchetto sorgente e spostamento delle dimensioni durante inserimento/rimozione. Il motore di scorrimento usa indici sparsi. Autoadattamento delle celle unite limitato, come indicato dalle prove; non si deducono dimensioni dalle celle unite.
-- Slides: tema classico bianco, suggerimenti di titolo e sottotitolo nell'editor, miniature a sinistra e note sotto. Gli elementi decorativi degli altri temi restano disponibili. Questi suggerimenti visivi non equivalgono alla gestione completa dei segnaposto PowerPoint.
-- Folio: Noto CJK incorporato in sottoinsiemi per nuovi testi cinesi, giapponesi e coreani, oltre a latino/greco/cirillico. Font originali nei PDF non sono tutti modificabili dal lettore ordinario.
+## Salvataggio
 
-## Motore incluso
+Workspace verifica la copia prima di sostituire il file. I pacchetti Office e OpenDocument vengono riaperti e il programma controlla le parti scritte. Windows rilegge il file temporaneo prima della sostituzione. Le conversioni richiedono una conferma quando possono perdere dati.
 
-[LibreOffice 26.8.4.1](https://www.libreoffice.org/licenses/) è incluso senza modificare i binari originali, con licenze e attribuzioni. Avanzato apre una copia in SOFI Backup in una finestra LibreOffice distinta: non è incorporato nell'editor HTML. Le conversioni PDF del documento completo e XLSX ricalcolate lavorano in un processo dedicato. Il percorso interattivo ammette file fino a 512 MB; ritorno e operazioni automatiche restano limitati a 24 MB.
+Il motore avanzato può produrre risultati diversi da Excel. Sui campioni con LAMBDA, slicer e Power Query, la conversione automatica in XLSX viene bloccata quando rileva nuovi errori di formula o parti mancanti o alterate. Per conservare gli elementi originali usa il salvataggio nel formato di partenza.
 
-La differenza di stampa sul campione con unioni vuote è stata ricondotta all'estensione stampabile e al filtro delle pagine vuote. Il ponte passa a Calc l'opzione corretta anche durante l'esportazione PDF, senza modificare i valori né aggiungere celle fittizie. Il confronto verifica dimensioni, numero delle pagine e testo estratto; l'ordine del testo nel PDF può differire dalla sequenza di estrazione Office. Non è una prova universale di equivalenza visiva.
-
-Nove file sintetici creati con Excel installato: riferimenti 3D/LET/LAMBDA/XLOOKUP, grafico combinato, pivot/slicer, XLSB, collegamenti locali, definizione Power Query, stampa con unioni e 480.004 celle. Il motore apre e risalva i nove campioni; il grafico combinato e la pivot hanno parti native. LAMBDA produce un errore nuovo nel campione, gli slicer non sono conservati e Power Query non è eseguito. Il client scarta le copie ricalcolate che introducono nuovi errori rispetto ai risultati sorgenti. I dati sono sintetici, non documenti reali di clienti.
-
-## Ambiti ancora incompleti
-
-VBA eseguibile, componenti aggiuntivi Microsoft, OLE modificabile dentro Workspace, Power Query/DAX e modelli dati, protezioni aziendali/IRM, collaborazione simultanea, OneDrive diretto, equivalenza completa di animazioni/transizioni/video, firme PDF crittografiche, PDF/UA e certificazione PDF/A. La funzione PDF/A-2 con tag imposta le opzioni del motore: nessuna convalida indipendente completa è stata conclusa.
-
-La suite non ha compatibilità Office al 100%. L'editor avanzato può convertire o omettere funzioni Microsoft. Gli originali devono restare conservati. I test su PC puliti Windows 10–11, installazione/UAC reale, più monitor e audio fisico restano aperti. Authenticode è rinviato dal proprietario.
-
-## Distribuzione
-
-Cinque installer completi con motore LibreOffice e librerie Microsoft Visual C++ x64 incluse. I pacchetti di aggiornamento sono disponibili sui tre canali di uscorp.it. I sorgenti sono privati e le release GitHub pubbliche.
+La compatibilità Office resta parziale. Le macro VBA sono conservate nei pacchetti compatibili, senza esecuzione. DAX, le fonti M esterne e la creazione di slicer richiedono strumenti dedicati. Il programma di installazione è privo di firma Authenticode. I cataloghi di aggiornamento sono firmati.
