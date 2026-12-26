@@ -1,12 +1,12 @@
-# UScorp Workspace 1.4.0
+# UScorp Workspace 1.4.1
 
-Versione stabile per Windows 10 e 11 x64. Le novità elencate qui sono disponibili negli editor di Workspace. Gli installer includono anche LibreOffice per gli strumenti avanzati.
+Versione stabile per Windows 10 e 11 x64. Le novità sono disponibili negli editor di Workspace. Gli installer includono anche LibreOffice per gli strumenti avanzati.
 
 | App | Novità | Prove |
 |---|---|---|
-| Write | Tabelle interne a una cella, controlli di contenuto, numerazione multilivello, riferimenti, bibliografia statica e indice. | Word ha riconosciuto una tabella 2 × 2 al secondo livello, quattro tipi di controllo e i campi di riferimento e indice. |
-| Cells | Calcolo iterativo, ricalcolo su richiesta dei dipendenti, raggruppamento di righe e colonne, riepilogo trimestrale, grafici a dispersione e a bolle. | Excel ha riaperto i fogli con gruppi, grafici e riepiloghi e ha calcolato il valore della formula iterativa. |
-| Slides | Collegamenti tra diapositive, azioni al clic su una forma e movimenti rettilinei. | In PowerPoint sono stati verificati il collegamento, la forma di avvio e l’effetto di movimento. |
-| Folio | Anteprima affiancata, modifica di testo ASCII in font standard, sostituzione, rotazione e compressione di immagini JPEG RGB. | Il PDF di prova riaperto contiene il testo corretto. La compressione ha ridotto il peso da 14.936 a 5.658 byte. |
+| Write | Modifica di etichette SmartArt semplici, correzioni linguistiche, dizionario personale, dettatura dove disponibile il riconoscimento vocale e inserimento di intervalli XLSX. | Word ha riconosciuto i cinque nodi del diagramma modificato, il testo corretto e la tabella XLSX. Per la dettatura è stato simulato il riconoscitore. |
+| Cells | Comandi locali con permesso di modifica, anteprima e assegnazione di valori. | Excel ha riaperto il foglio con il valore inserito da un modulo di prova. Il comando esterno è stato rifiutato. |
+| Slides | Tabelle, grafici con dati incorporati, connettori, trasformazioni tra forme, registrazione e video MP4. | PowerPoint ha riconosciuto tabelle, grafici, connettori, animazione, traccia audio e durata. Anteprima video a 720p verificata in Edge. |
+| Folio | Verifiche di riapertura, annotazioni e gestione delle copie protette. | Prove su PDF con testo, immagini, annotazioni, moduli e password. |
 
-Le tabelle interne supportano un livello e il formato DOCX. Le animazioni interattive usano PPTX. La modifica del testo PDF riguarda singole sequenze con Helvetica, Times-Roman e Courier standard. La ricodifica JPEG può ridurre la qualità. Controllare l’anteprima e conservare l’originale.
+Le automazioni supportano un sottoinsieme di assegnazioni di testo e valori. I progetti VBA incorporati restano passivi. Gli intervalli Cells richiedono la selezione del file di origine per l’aggiornamento. L’esportazione video usa una resa semplificata e supporta testo, immagini, audio e forme rettangolari. La registrazione è stata provata con un flusso audio sintetico. La disponibilità del microfono e del riconoscitore dipende dal sistema.
