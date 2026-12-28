@@ -1,21 +1,17 @@
-# Cells 1.4.9 · Uscorp Tech
+# Cells 1.5.0 · Uscorp Tech
 
-Windows 10–11 x64, gratuito proprietario. Quattro app indipendenti e un gestore unico, senza account obbligatorio per i documenti.
+Workspace 1.5.0 per Windows 10–11 x64. Gratuito proprietario.
 
-[Pagina ufficiale](https://www.uscorp.it/download/cells/) · [Guida](GUIDA-CLIENTI.md) · [Novità e limiti](NOVITA.md)
+14 Language Pack condivisi da Write, Cells, Slides e Folio. Selezione multipla nel setup; pacchetti autonomi per l’utente Windows. Italiano incluso. Le nuove traduzioni sono automatiche; revisione madrelingua integrale da completare.
 
-![Cells](anteprima/cells-light.png)
+Il setup scarica da uscorp.it soltanto i componenti scelti e il motore comune necessario, verificandone dimensioni e SHA-256 prima dell’installazione. Serve Internet per i componenti mancanti. Cartella personalizzabile e unica registrazione Workspace; sorgenti privati, download pubblici. Per aggiornare: Impostazioni → Controlla ora.
 
-| App | Download |
-| --- | --- |
-| Cells | [Scarica 1.4.9](https://github.com/uscorptech/Cells-Releases/releases/download/v1.4.9/Uscorp-Cells-Setup-1.4.9.exe) |
+Include il lavoro cumulativo su riferimenti Write, grafici multiserie Cells/Slides, commenti PDF e collegamenti cloud. Le registrazioni Google, Microsoft e Dropbox e gli accessi reali non sono ancora disponibili.
 
-Interfaccia con comandi finestra integrati, ribbon adattivo e SOFI dentro l'area di lavoro. Write aggiunge due righelli, Cells dimensioni delle righe/colonne e adattamento al doppio clic, Slides un tema classico e note, Folio font CJK. Avanzato apre una copia in un editor LibreOffice dedicato, incluso nell'installer.
+Compatibilità Office parziale. PC puliti/UAC reale, più monitor e revisione madrelingua completa restano da collaudare. Authenticode rinviato; Windows può mostrare un avviso. Conservare gli originali.
 
-**Compatibilità Office parziale.** VBA, Power Query/DAX, slicer e altre funzioni Microsoft non hanno parità completa. Il motore avanzato ha una differenza LAMBDA verificata; le copie ricalcolate con nuovi errori vengono scartate. Conserva gli originali.
+[Download e Language Pack](https://www.uscorp.it/apps/workspace/downloads/#language-packs)
 
-Da Impostazioni scegli Controlla ora e poi Aggiorna. Il programma di aggiornamento scarica l’installer completo dopo la conferma. La suite e i pacchetti singoli includono il motore comune. Servono circa 2 GB più spazio temporaneo. Windows può mostrare un avviso per l’installer.
+![Anteprima](anteprima/cells-light.png)
 
-Il canale stabile di uscorp.it distribuisce gli aggiornamenti. I cataloghi sono firmati. Licenze e attribuzioni sono incluse nel pacchetto.
-
-![Cells scuro](anteprima/cells-dark.png)
+[Guida e limiti](NOVITA.md)
