@@ -10,6 +10,6 @@ L’editor ordinario e il percorso Avanzato restano distinti: Avanzato usa la co
 
 Sono stati controllati i pacchetti, i cataloghi firmati e le interfacce tradotte. Le prove native Windows registrano separatamente installazione isolata, rimozione, conservazione dei file personali, WebView2, salvataggi e conversioni. Le prove su runner non sostituiscono il collaudo UAC, audio, GPU, più monitor e aggiornamento sullo Snapdragon fisico. Gli installer restano privi di Authenticode.
 
-[Download ufficiali](https://www.uscorp.it/apps/workspace/downloads/) · [Compatibilità e registro](https://www.uscorp.it/apps/workspace/downloads/) · [Language Pack](https://www.uscorp.it/apps/workspace/downloads/#workspace-language-packs)
+[Download ufficiali](https://www.uscorp.it/apps/workspace/downloads/) · [Compatibilità e registro](https://www.uscorp.it/apps/workspace/downloads/) · [Language Pack](https://www.uscorp.it/apps/workspace/downloads/#language-packs)
 
-Prima di aggiornare salva il lavoro e chiudi le app. Il setup consente di scegliere cartella, applicazioni e Language Pack. La suite ARM64 richiede Windows 11 su ARM, .NET Framework 4.8.1 e WebView2; x64 richiede .NET Framework 4.8. Le impostazioni e i documenti personali sono conservati.
+Pubblicata e verificata il 31 dicembre 2026 su uscorp.it e nelle cinque release pubbliche GitHub; sorgenti privati. Il [run nativo 52962315534](https://github.com/uscorptech/Workspace/actions/runs/52962315534) è riuscito su entrambe le architetture. Il motore ARM64 ha completato installazione, caricamento dei runtime e rimozione di 19.314 file, conservando quelli estranei. I sei cataloghi sono attivati dopo il confronto integrale dei 129 file distributivi preparati e dei download HTTPS.
