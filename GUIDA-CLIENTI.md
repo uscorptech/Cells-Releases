@@ -1,54 +1,15 @@
-# Cells 1.6.0 · Guida
+# Workspace 1.6.1
 
-# Workspace 1.6.0
+Write, Cells, Slides e Folio sono disponibili per Windows x64 e per Windows 11 ARM64. Scegli x64 per Intel/AMD, ARM64 per un PC Windows su ARM come Snapdragon. I file e le impostazioni personali conservano il loro percorso.
 
-Windows 10–11 x64, gratuito proprietario. Write, Cells, Slides e Folio restano applicazioni indipendenti, con un gestore comune e quattordici Language Pack condivisi, aggiornati a 1.553 testi.
+La versione ARM64 comprende host .NET Framework 4.8.1, loader WebView2 ARM64, LibreOffice ARM64 e componenti Python ARM64. I canali firmati degli aggiornamenti distinguono l’architettura e rifiutano i pacchetti dell’altra architettura. Il passaggio manuale conserva i file estranei o modificati e ritira i vecchi componenti del motore solo se corrispondono alle copie distribuite.
 
-## Novità native
+Sono disponibili 14 Language Pack per ciascuna architettura. Ogni pacchetto applica la lingua alle quattro app. Il programma di installazione della suite conserva la selezione delle app e scarica i componenti scelti. Italiano e le lingue di base restano inclusi. La revisione madrelingua delle traduzioni nuove è ancora da completare.
 
-- **Interfaccia:** menu Convert comune alle quattro app; uscita con Annulla, Bozza, Salva e Chiudi. Chiudi non avvia un nuovo salvataggio o una bozza ritardata.
-- **Installer:** elenco Language Pack richiudibile anche con Escape, contenuto nel proprio spazio per lasciare raggiungibile Sfoglia.
-- **Cells:** menu contestuale su celle e intervalli, anche con Maiusc+F10. Diciannove comandi operativi: appunti e incolla speciale, righe/colonne, cancellazione, analisi, filtri, ordinamento, formato celle, elenco valori e nomi definiti.
+L’editor ordinario e il percorso Avanzato restano distinti: Avanzato usa la copia LibreOffice inclusa. La distribuzione ufficiale LibreOffice ARM64 non include tutti i componenti accessori presenti in quella x64, per esempio CoinMP e Firebird. Non è promessa la parità con Microsoft Office. VBA completo, Power Query/DAX, collaborazione e gli altri limiti del registro restano classificati separatamente. Conserva gli originali e verifica le copie convertite.
 
-- **Write:** revisioni più precise e commenti collegati al testo selezionato, conversazioni e risoluzione; formule matematiche annidate/in linea nei DOCX; revisione linguistica, dizionario personale e controlli della dettatura.
-- **Cells:** riferimenti 3D rettangolari e riordino dei fogli, riferimenti e convalida durante le modifiche strutturali; formule matriciali localizzate, completamento nella cella e barra delle formule. Correzioni dei separatori nelle proposte SOFI.
-- **Cells:** formati scientifici, frazionari, orari e calendari più fedeli; filtri, gruppi e subtotali collegati alle righe visibili. Filtri ODS standard nei casi supportati.
-- **Cells:** sparkline multiple e tra fogli; scenari numerici nominati con anteprima del risultato. Collegamenti persistenti a CSV, JSON e tabelle locali, trasformazioni di tipo/spazi e aggiornamento manuale con anteprima.
-- **Slides:** eredità dei font nei PPTX, livelli ODP, sfumature e ombre standard supportate; ritagli proporzionali e punto focale delle immagini, mantenuti anche nei fotogrammi video supportati.
-- **Folio:** modifica di frammenti di testo e immagini originali nei casi riconosciuti, trasparenza e orientamento JPEG; regole persistenti dei moduli. Ritaglio relativo alla pagina ruotata, anteprima e possibilità di adeguare il formato al ritaglio.
-- **Folio:** evidenziazioni, sottolineature e barrature ruotate con aspetto PDF standard. Modifica ed eliminazione dei commenti importati, comprese risposte, stato e popup, con protezione degli oggetti condivisi e dei riferimenti esterni.
+Sono stati controllati i pacchetti, i cataloghi firmati e le interfacce tradotte. Le prove native Windows registrano separatamente installazione isolata, rimozione, conservazione dei file personali, WebView2, salvataggi e conversioni. Le prove su runner non sostituiscono il collaudo UAC, audio, GPU, più monitor e aggiornamento sullo Snapdragon fisico. Gli installer restano privi di Authenticode.
 
-I salvataggi conservativi mantengono le parti estranee riconosciute; le conversioni a rischio richiedono un avviso e una scelta esplicita. Le operazioni non supportate possono essere bloccate per conservare l’originale. I backup personali restano nel profilo Windows.
+[Download ufficiali](https://www.uscorp.it/apps/workspace/downloads/) · [Compatibilità e registro](https://www.uscorp.it/apps/workspace/downloads/) · [Language Pack](https://www.uscorp.it/apps/workspace/downloads/#workspace-language-packs)
 
-## Compatibilità e limiti
-
-Il registro dei 164 interventi conta **28 verificati, 131 parziali e 5 bloccati**. La suite non dichiara compatibilità Office totale. I confronti effettuati con Office, gli schemi e i parser PDF coprono i campioni indicati nel registro; non dimostrano equivalenza su ogni documento, versione o font.
-
-Le funzioni elencate sopra sono native entro i limiti dichiarati nei controlli. **Avanzato** usa il motore LibreOffice incluso per modificare una copia. VBA, Power Query/DAX completi, componenti aggiuntivi, collaborazione simultanea e tutti gli oggetti complessi non diventano nativi con questo aggiornamento. Alcuni elementi importati vengono soltanto conservati nel pacchetto.
-
-I collegamenti CSV/JSON/tabelle locali si aggiornano in Cells: i valori sono celle standard, il collegamento è un metadato Workspace. Excel lo mantiene negli XLSX, ma lo elimina quando risalva in ODS. Un altro PC o un file spostato richiede il ricollegamento. Nessuna lettura automatica delle origini.
-
-Il menu contestuale copre i comandi elencati: note/commenti, collegamenti ipertestuali e inserimento/eliminazione con spostamento di singole celle restano da aggiungere. La trasposizione delle formule modificabili è bloccata con un avviso; è disponibile quella dei valori.
-
-Scenari: massimo 100 per foglio, 32 celle numeriche ciascuno; tabelle dati dinamiche native ancora da completare. Sparkline ODS, alcuni effetti/ritagli ODP e formule matematiche ODT possono richiedere un formato alternativo o una conversione con perdita dichiarata. La rimozione dei commenti PDF non è redazione forense.
-
-Google Drive, OneDrive e Dropbox richiedono ancora registrazioni delle app e accessi reali; le prove dei servizi cloud non equivalgono a una sincronizzazione di tutti gli account. SharePoint e Authenticode rimangono sospesi. La dettatura dipende dal servizio e dai permessi del dispositivo; più monitor/audio fisici, PC Windows puliti, UAC reale e revisione madrelingua completa restano da collaudare.
-
-## Installazione e aggiornamento
-
-Il setup permette di scegliere applicazioni, cartella e più Language Pack, e scarica da uscorp.it soltanto i componenti mancanti, verificandone dimensioni e SHA-256 prima dell’installazione. Il motore comune viene riutilizzato quando è identico. Il gestore permette di modificare o rimuovere le app; i documenti personali sono conservati.
-
-Per aggiornare: **Impostazioni → Controlla ora → Aggiorna**. Gli installer sono senza Authenticode e Windows può mostrare un avviso. Conservare una copia degli originali e verificare i documenti complessi prima di sostituirli.
-
-[Download e Language Pack](https://www.uscorp.it/apps/workspace/downloads/#language-packs)
-
-
-## Installazione e lingue
-
-Scarica il setup, scegli le applicazioni e la cartella, quindi seleziona i Language Pack desiderati. Attendi il download verificato e autorizza Windows quando richiesto. Per modificare o rimuovere le app usa il gestore Workspace nelle Impostazioni di Windows.
-
-I Language Pack autonomi si installano per l’utente Windows corrente. Da Impostazioni → Lingua scegli la lingua comune alle quattro app. I pacchetti non traducono i documenti.
-
-## Documenti
-
-Apri Write, Cells, Slides o Folio dal relativo collegamento. Conserva gli originali, controlla gli avvisi di compatibilità e salva copie dei documenti complessi. Avanzato apre una copia nel motore LibreOffice incluso. I backup personali restano nel profilo Windows.
+Prima di aggiornare salva il lavoro e chiudi le app. Il setup consente di scegliere cartella, applicazioni e Language Pack. La suite ARM64 richiede Windows 11 su ARM, .NET Framework 4.8.1 e WebView2; x64 richiede .NET Framework 4.8. Le impostazioni e i documenti personali sono conservati.
